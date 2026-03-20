@@ -1,0 +1,1065 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="/assets/img/favicon.ico">
+		<title>results</title>
+		<script type="module" crossorigin="" src="/js/common.min.js?v=1773993085378"></script>
+		<script type="module" crossorigin="" src="/js/main.min.js?v=1773993085378"></script>
+		<script type="module" crossorigin="" src="/js/title.min.js?v=1773993085378"></script>
+		<script type="module" crossorigin="" src="/js/slider.min.js?v=1773993085378"></script>
+		<script type="module" crossorigin="" src="/js/play.min.js?v=1773993085378"></script>
+		<script type="module" crossorigin="" src="/js/breadcrumbs.min.js?v=1773993085378"></script>
+		<link rel="stylesheet" crossorigin="" href="/css/main.min.css?v=1773993085378">
+		<link rel="stylesheet" crossorigin="" href="/css/title.min.css?v=1773993085378">
+		<link rel="stylesheet" crossorigin="" href="/css/slider.min.css?v=1773993085378">
+		<link rel="stylesheet" crossorigin="" href="/css/play.min.css?v=1773993085378">
+		<link rel="stylesheet" crossorigin="" href="/css/breadcrumbs.min.css?v=1773993085378">
+		<link rel="stylesheet" crossorigin="" href="/css/results.min.css?v=1773993085378">
+	</head>
+	<body>
+		<div class="wrapper">
+			<!--
+data-fls-header
+data-fls-header-scroll
+data-fls-header-scroll-show="3000"
+-->
+			<header class="header" =""="">
+				<div class="header__container">
+					<a class="header__logo link_base dfrcc" href="/">
+						<picture>
+							<img class="img" alt="Logo" src="/assets/img/logo/logo1-removebg-preview.webp">
+						</picture>
+						<!-- <img class="img" src="@img/logotype_dark.svg" alt="Logo"/> -->
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="/" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="/news" class="menu__link">News</a>
+								</li>
+								<li class="menu__item">
+									<a href="/video" class="menu__link">Video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post" class="menu__link">Post</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post-video" class="menu__link">Post-video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/standings" class="menu__link">Standings</a>
+								</li>
+								<li class="menu__item">
+									<a href="/results" class="menu__link menu__link--active">Results</a>
+								</li>
+								<li class="menu__item">
+									<a href="/review" class="menu__link">Review</a>
+								</li>
+								<li class="menu__item">
+									<a href="/teams" class="menu__link">Teams</a>
+								</li>
+								<li class="menu__item">
+									<a href="/team" class="menu__link">Team</a>
+								</li>
+								<li class="menu__item">
+									<a href="/player" class="menu__link">Player</a>
+								</li>
+								<li class="menu__item">
+									<a href="/privacy" class="menu__link">Privacy Policy</a>
+								</li>
+								<li class="menu__item">
+									<a href="/contacts" class="menu__link">Contacts</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page page--results">
+				<section class="results-calendar">
+					<div class="results-calendar__container">
+						<div data-fls-title="" class="title__wrapper">
+							<h3 class="title title--white">Fixture & Results</h3>
+							<div class="title__btns">
+								<button type="button" class="swiper-button-prev date-prev"></button>
+								<button type="button" class="swiper-button-next date-next"></button>
+							</div>
+						</div>
+						<div data-fls-slider="" class="date__slider swiper">
+							<!-- Частина слайдера, що рухається -->
+							<div class="date__wrapper swiper-wrapper">
+								<!-- Слайд -->
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay1</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay2</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay3</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay4</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay5</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay6</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay7</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay8</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay9</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay10</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay11</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay12</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay13</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">MatchDay14</span>
+									</button>
+								</div>
+								<div class="date__slide swiper-slide">
+									<button class="date__btn">
+										<span class="date__day">14/16 Apr</span>
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="results">
+					<div class="results__container">
+						<nav data-fls-breadcrumbs="" class="breadcrumbs">
+							<ul class="breadcrumbs-body">
+								<li class="breadcrumbs-item">
+									<a href="/" class="breadcrumbs-link">Home</a>
+								</li>
+								<li class="breadcrumbs-item">
+									<a href="/results" class="breadcrumbs-link">Fixture & Results</a>
+								</li>
+							</ul>
+						</nav>
+						<div class="results__blocks">
+							<div class="results__block">
+								<h3 class="results__title">Wednesday 22 October 2025</h3>
+								<h5 class="results__subtitle">League phase - Matchday1</h5>
+								<div class="results__items">
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="results__block">
+								<h3 class="results__title">Wednesday 22 October 2025</h3>
+								<h5 class="results__subtitle">League phase - Matchday2</h5>
+								<div class="results__items">
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="results__block">
+								<h3 class="results__title">Wednesday 22 October 2025</h3>
+								<h5 class="results__subtitle">League phase - Matchday3</h5>
+								<div class="results__items">
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+									<div class="results__item item-results">
+										<div class="item-results__body">
+											<div class="item-results__teams">
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Glimpt</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+												<div class="item-results__team">
+													<div class="item-results__team-icon">
+														<picture>
+															<img alt="club" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a href="/team" class="item-results__team-name">Galatasaray</a>
+													<p class="item-results__team-score">3</p>
+												</div>
+											</div>
+											<div class="item-results__review">
+												<a href="/review" class="item-results__video">
+													<picture>
+														<img alt="Image" src="/assets/img/results/fbl-eur-c1-galatasaray-bodo_glimt.avif">
+													</picture>
+													<button data-fls-play="" class="play play--small">
+														<p class="play__duration --icon-play">01:59</p>
+													</button>
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__navigation">
+						<div class="footer__logo">
+							<a href="" class="footer__logo-image">
+								<picture>
+									<img alt="logo" src="/assets/img/logo/logo1-removebg-preview.webp">
+								</picture>
+								<!-- <img src="@img/logo_dark.svg" alt="logo" /> -->
+							</a>
+						</div>
+						<div data-fls-spollers="479.98, max" data-fls-spollers-one="" class="footer__nav">
+							<details data-fls-spollers-open="" class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary>
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+						</div>
+					</div>
+					<div class="footer__services">
+						<ul class="footer__services-menu">
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Privacy</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Terms and conditions</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Cookie policy</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Cookie Settings</a>
+							</li>
+						</ul>
+					</div>
+					<div class="footer__copyright">
+						<p class="footer__copyright-txt">© 1998-2025 UEFA. All rights reserved.</p>
+						<p class="footer__copyright-txt">
+							The UEFA word, the UEFA logo and all marks related to UEFA competitions,
+        are protected by trademarks and/or copyright of UEFA. No use for
+        commercial purposes may be made of such trademarks. Use of UEFA.com
+        signifies your agreement to the Terms and Conditions and Privacy Policy.
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="/assets/img/favicon.ico">
+		<title>standings</title>
+		<script type="module" crossorigin="" src="/js/common.min.js?v=1773993085375"></script>
+		<script type="module" crossorigin="" src="/js/main.min.js?v=1773993085375"></script>
+		<script type="module" crossorigin="" src="/js/select.min.js?v=1773993085375"></script>
+		<script type="module" crossorigin="" src="/js/title.min.js?v=1773993085375"></script>
+		<script type="module" crossorigin="" src="/js/breadcrumbs.min.js?v=1773993085375"></script>
+		<link rel="stylesheet" crossorigin="" href="/css/main.min.css?v=1773993085375">
+		<link rel="stylesheet" crossorigin="" href="/css/select.min.css?v=1773993085375">
+		<link rel="stylesheet" crossorigin="" href="/css/title.min.css?v=1773993085375">
+		<link rel="stylesheet" crossorigin="" href="/css/breadcrumbs.min.css?v=1773993085375">
+		<link rel="stylesheet" crossorigin="" href="/css/standings.min.css?v=1773993085375">
+	</head>
+	<body>
+		<div class="wrapper">
+			<!--
+data-fls-header
+data-fls-header-scroll
+data-fls-header-scroll-show="3000"
+-->
+			<header class="header" data-fls-header="" data-fls-header-scroll="" data-fls-header-scroll-show="">
+				<div class="header__container">
+					<a class="header__logo link_base dfrcc" href="/">
+						<picture>
+							<img class="img" alt="Logo" src="/assets/img/logo/logo1-removebg-preview.webp">
+						</picture>
+						<!-- <img class="img" src="@img/logotype_dark.svg" alt="Logo"/> -->
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="/" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="/news" class="menu__link">News</a>
+								</li>
+								<li class="menu__item">
+									<a href="/video" class="menu__link">Video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post" class="menu__link">Post</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post-video" class="menu__link">Post-video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/standings" class="menu__link menu__link--active">Standings</a>
+								</li>
+								<li class="menu__item">
+									<a href="/results" class="menu__link">Results</a>
+								</li>
+								<li class="menu__item">
+									<a href="/review" class="menu__link">Review</a>
+								</li>
+								<li class="menu__item">
+									<a href="/teams" class="menu__link">Teams</a>
+								</li>
+								<li class="menu__item">
+									<a href="/team" class="menu__link">Team</a>
+								</li>
+								<li class="menu__item">
+									<a href="/player" class="menu__link">Player</a>
+								</li>
+								<li class="menu__item">
+									<a href="/privacy" class="menu__link">Privacy Policy</a>
+								</li>
+								<li class="menu__item">
+									<a href="/contacts" class="menu__link">Contacts</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page page--standings">
+				<section class="standings">
+					<div class="standings__container">
+						<nav data-fls-breadcrumbs="" class="breadcrumbs">
+							<ul class="breadcrumbs-body">
+								<li class="breadcrumbs-item">
+									<a href="/" class="breadcrumbs-link">Home</a>
+								</li>
+								<li class="breadcrumbs-item">
+									<a href="/standings" class="breadcrumbs-link">Standings</a>
+								</li>
+							</ul>
+						</nav>
+						<div data-fls-title="" class="title__wrapper">
+							<h3 class="title">Standings</h3>
+						</div>
+						<div data-fls-select-one="" class="standings__btns">
+							<select name="form[]" data-fls-select="" data-fls-select-modif="schedule">
+								<option value="1" selected>2025</option>
+								<option value="2">2024</option>
+								<option value="3">2023</option>
+								<option value="4">2022</option>
+								<option value="2">2021</option>
+								<option value="3">2020</option>
+								<option value="4">2019</option>
+							</select>
+							<select name="form[]" data-fls-select="" data-fls-select-modif="schedule">
+								<option value="1" selected>MatchDay 1</option>
+								<option value="2">MatchDay 2</option>
+								<option value="3">MatchDay 3</option>
+								<option value="4">MatchDay 4</option>
+								<option value="2">MatchDay 5</option>
+								<option value="3">MatchDay 6</option>
+							</select>
+							<select name="form[]" data-fls-select="" data-fls-select-modif="schedule">
+								<option value="1" selected>Team</option>
+								<option value="2">barselona</option>
+								<option value="3">LaLiga</option>
+								<option value="4">Bundesliga</option>
+								<option value="2">Ligue 1</option>
+								<option value="3">Mexico</option>
+							</select>
+						</div>
+						<div class="tables__overflow">
+							<table class="tables w100pc">
+								<thead>
+									<tr class="tables-row tables-row--head">
+										<th class="dfrcc">
+											<span>Position</span>
+										</th>
+										<th class="dfrc">Team</th>
+										<th class="dfrcc">M</th>
+										<th class="dfrcc">W</th>
+										<th class="dfrcc">D</th>
+										<th class="dfrcc">L</th>
+										<th class="dfrcc">GF</th>
+										<th class="dfrcc">GA</th>
+										<th class="dfrcc">GD</th>
+										<th class="dfrcc">P</th>
+										<th class="dfrcc">F</th>
+									</tr>
+								</thead>
+								<tbody class="tables-rows">
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num tables-row__num--green">1</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" alt="Team Icon" src="/assets/img/club/1.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">FC Bayern München</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num tables-row__num--greenLight">2</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/2.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">Bayer 04 Leverkusen</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num tables-row__num--greenLight">3</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/3.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">Eintracht Frankfurt</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num tables-row__num--lithgYellow">4</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<source media="(max-width: 600px)" srcset="/assets/img/club/4-600.webp" type="image/webp">
+													<img class="img" src="/assets/img/club/4.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">Borussia Dortmund</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num tables-row__num--lithgYellow">5</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/5.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">SC Freiburg</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num">6</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/6.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">FSV Mainz 05</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num">7</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/7.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">RB Leipzig</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num">8</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/8.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">SV Werder Bremen</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num">9</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/9.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">VfB Stuttgart</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num tables-row__num--lightred">10</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/Bayer.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">Borussia Mönchengladbach</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num tables-row__num--lightred">11</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+													<img class="img" src="/assets/img/club/arsenal_logo.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">VfL Wolfsburg</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+									<tr class="tables-row">
+										<td class="dfrcc tables-row__num tables-row__num--lightred">12</td>
+										<td class="tables-row__team dfrcfs cg10">
+											<div class="tables-row__team-icon dfrcc">
+												<picture>
+													<img class="img" src="/assets/img/club/atletico.webp">
+												</picture>
+											</div>
+											<a class="link_base tables-row__team-name fc_deepblue" href="#">FC Augsburg</a>
+										</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+										<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+										<td class="tables-row__items cg5">
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">w</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+											<div class="tables-row__item dfccsb">
+												<span class="tables-row__item-txt fc_gray">d</span>
+												<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+											</div>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__navigation">
+						<div class="footer__logo">
+							<a href="" class="footer__logo-image">
+								<picture>
+									<img alt="logo" src="/assets/img/logo/logo1-removebg-preview.webp">
+								</picture>
+								<!-- <img src="@img/logo_dark.svg" alt="logo" /> -->
+							</a>
+						</div>
+						<div data-fls-spollers="479.98, max" data-fls-spollers-one="" class="footer__nav">
+							<details data-fls-spollers-open="" class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary>
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+						</div>
+					</div>
+					<div class="footer__services">
+						<ul class="footer__services-menu">
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Privacy</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Terms and conditions</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Cookie policy</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Cookie Settings</a>
+							</li>
+						</ul>
+					</div>
+					<div class="footer__copyright">
+						<p class="footer__copyright-txt">© 1998-2025 UEFA. All rights reserved.</p>
+						<p class="footer__copyright-txt">
+							The UEFA word, the UEFA logo and all marks related to UEFA competitions,
+        are protected by trademarks and/or copyright of UEFA. No use for
+        commercial purposes may be made of such trademarks. Use of UEFA.com
+        signifies your agreement to the Terms and Conditions and Privacy Policy.
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

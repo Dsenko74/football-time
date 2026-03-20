@@ -1,0 +1,1596 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="/assets/img/favicon.ico">
+		<title>player</title>
+		<script type="module" crossorigin="" src="/js/common.min.js?v=1773993085381"></script>
+		<script type="module" crossorigin="" src="/js/main.min.js?v=1773993085381"></script>
+		<script type="module" crossorigin="" src="/js/tabs.min.js?v=1773993085381"></script>
+		<script type="module" crossorigin="" src="/js/title.min.js?v=1773993085381"></script>
+		<script type="module" crossorigin="" src="/js/slider.min.js?v=1773993085381"></script>
+		<script type="module" crossorigin="" src="/js/play.min.js?v=1773993085381"></script>
+		<script type="module" crossorigin="" src="/js/btn.min.js?v=1773993085381"></script>
+		<script type="module" crossorigin="" src="/js/breadcrumbs.min.js?v=1773993085381"></script>
+		<link rel="stylesheet" crossorigin="" href="/css/main.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/tabs.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/title.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/slider.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/play.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/btn.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/breadcrumbs.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/player.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/team.min.css?v=1773993085381">
+		<link rel="stylesheet" crossorigin="" href="/css/index.min.css?v=1773993085381">
+	</head>
+	<body>
+		<div class="wrapper">
+			<!--
+data-fls-header
+data-fls-header-scroll
+data-fls-header-scroll-show="3000"
+-->
+			<header class="header" data-fls-header="" data-fls-header-scroll="" data-fls-header-scroll-show="">
+				<div class="header__container">
+					<a class="header__logo link_base dfrcc" href="/">
+						<picture>
+							<img class="img" alt="Logo" src="/assets/img/logo/logo1-removebg-preview.webp">
+						</picture>
+						<!-- <img class="img" src="@img/logotype_dark.svg" alt="Logo"/> -->
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="/" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="/news" class="menu__link">News</a>
+								</li>
+								<li class="menu__item">
+									<a href="/video" class="menu__link">Video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post" class="menu__link">Post</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post-video" class="menu__link">Post-video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/standings" class="menu__link">Standings</a>
+								</li>
+								<li class="menu__item">
+									<a href="/results" class="menu__link">Results</a>
+								</li>
+								<li class="menu__item">
+									<a href="/review" class="menu__link">Review</a>
+								</li>
+								<li class="menu__item">
+									<a href="/teams" class="menu__link">Teams</a>
+								</li>
+								<li class="menu__item">
+									<a href="/team" class="menu__link">Team</a>
+								</li>
+								<li class="menu__item">
+									<a href="/player" class="menu__link menu__link--active">Player</a>
+								</li>
+								<li class="menu__item">
+									<a href="/privacy" class="menu__link">Privacy Policy</a>
+								</li>
+								<li class="menu__item">
+									<a href="/contacts" class="menu__link">Contacts</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<!-- <link rel="stylesheet" href="@components/pages/standings/standings.scss" /> -->
+			<main class="page page--player">
+				<section class="player-banner">
+					<div class="player-banner__container">
+						<div class="player-banner__body">
+							<div class="player-banner__info">
+								<p class="player-banner__name">Bukayo</p>
+								<h2 class="player-banner__surname">Saka</h2>
+								<div class="player-banner__location">
+									<div class="player-banner__flag">
+										<div class="player-banner__flag-icon">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+												<img alt="arsenal" src="/assets/img/club/arsenal_logo.webp">
+											</picture>
+										</div>
+										<p class="player-banner__flag-name">Arsenal</p>
+									</div>
+									<div class="player-banner__flag">
+										<div class="player-banner__flag-icon">
+											<picture>
+												<img alt="england" src="/assets/img/icon/ENG.webp">
+											</picture>
+										</div>
+										<p class="player-banner__flag-name">England</p>
+									</div>
+								</div>
+							</div>
+							<div class="player-banner__image">
+								<div class="player-banner__icon">
+									<picture>
+										<source media="(max-width: 600px)" srcset="/assets/img/player/player-600.webp" type="image/webp">
+										<img alt="Saka" src="/assets/img/player/player.webp">
+									</picture>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<div class="player">
+					<div class="player__container">
+						<nav data-fls-breadcrumbs="" class="breadcrumbs mt24">
+							<ul class="breadcrumbs-body">
+								<li class="breadcrumbs-item">
+									<a href="/" class="breadcrumbs-link">Home</a>
+								</li>
+								<li class="breadcrumbs-item">
+									<a href="/teams" class="breadcrumbs-link">Teams</a>
+								</li>
+								<li class="breadcrumbs-item">
+									<a href="/team" class="breadcrumbs-link">Mancity</a>
+								</li>
+								<li class="breadcrumbs-item">
+									<a href="/player" class="breadcrumbs-link">Bukayo Saka</a>
+								</li>
+							</ul>
+						</nav>
+						<div class="player__body">
+							<div data-fls-tabs="" data-fls-tabs-animate="1000" class="tabs tabs-player">
+								<div data-fls-tabs-titles="" class="tabs__navigation">
+									<button type="button" class="tabs__title --tab-active">Overview</button>
+									<button type="button" class="tabs__title">Stats</button>
+									<button type="button" class="tabs__title">Matches</button>
+									<button type="button" class="tabs__title">News</button>
+								</div>
+								<div data-fls-tabs-body="" class="tabs__content">
+									<!-- Overview -->
+									<div class="tabs__body">
+										<section class="player-info">
+											<div class="">
+												<div class="player-info__items">
+													<div class="player-info__item">
+														<p class="player-info__item-type">Position</p>
+														<p class="player-info__item-value">7</p>
+													</div>
+													<div class="player-info__item">
+														<p class="player-info__item-type">Country</p>
+														<p class="player-info__item-value">England</p>
+													</div>
+													<div class="player-info__item">
+														<p class="player-info__item-type">Date of birth</p>
+														<p class="player-info__item-value">05/9/2001 (24)</p>
+													</div>
+													<div class="player-info__item">
+														<p class="player-info__item-type">Position</p>
+														<p class="player-info__item-value">Forward</p>
+													</div>
+												</div>
+											</div>
+										</section>
+										<section class="player-matches">
+											<div class="">
+												<div data-fls-title="" class="title__wrapper">
+													<h3 class="title">next matches</h3>
+												</div>
+												<div class="player-matches__items">
+													<div class="player-matches__item elem-matches">
+														<div class="elem-matches__body">
+															<div class="elem-matches__location">
+																<div class="elem-matches__location-icon">
+																	<img src="/assets/img/icon/lch1.svg" alt="league">
+																</div>
+																<div class="elem-matches__location-content">
+																	<p class="elem-matches__location-name">UEFA League Champions</p>
+																	<div class="elem-matches__location-date">
+																		<p class="elem-matches__location-day">Wed</p>
+																		<p class="elem-matches__location-day">10 Dec 2025</p>
+																		<p class="elem-matches__location-day">League phase</p>
+																	</div>
+																</div>
+															</div>
+															<div class="elem-matches__match">
+																<div class="elem-matches__team">
+																	<div class="elem-matches__team-icon">
+																		<picture>
+																			<img alt="club" src="/assets/img/club/mancity.webp">
+																		</picture>
+																	</div>
+																	<p class="elem-matches__team-name">Man City</p>
+																</div>
+																<div class="elem-matches__scores">
+																	<p class="elem-matches__score">22</p>
+																	<p class="elem-matches__score">-</p>
+																	<p class="elem-matches__score">00</p>
+																</div>
+																<div class="elem-matches__team">
+																	<div class="elem-matches__team-icon">
+																		<picture>
+																			<img alt="club" src="/assets/img/club/barselona.webp">
+																		</picture>
+																	</div>
+																	<p class="elem-matches__team-name">Barselona</p>
+																</div>
+															</div>
+															<div class="elem-matches__btns">
+																<a data-fls-btn="" href="/news" class="btn">
+																	<span>Match Center</span>
+																</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</section>
+										<section class="team-stats">
+											<div class="">
+												<div class="team-stats__body">
+													<div data-fls-title="" class="title__wrapper">
+														<h3 class="title">Key Stats</h3>
+													</div>
+													<div class="team-indicator__rows mb24">
+														<div class="team-indicator__row">
+															<div class="team-indicator__modules">
+																<div class="team-indicator__modules-circle">
+																	<span class="team-indicator__modules-circle-num">4</span>
+																	<span class="team-indicator__modules-circle-text">Total attemps</span>
+																</div>
+																<div class="team-indicator__modules-items">
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco"></div>
+																		<span class="team-indicator__modules-item-descr">Won</span>
+																	</div>
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco team-indicator__modules-item-deco--pink"></div>
+																		<span class="team-indicator__modules-item-descr">Draw</span>
+																	</div>
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco team-indicator__modules-item-deco--cain"></div>
+																		<span class="team-indicator__modules-item-descr">Lost</span>
+																	</div>
+																</div>
+															</div>
+															<div class="team-indicator__items">
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item dfcfsfs">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+															</div>
+														</div>
+													</div>
+													<a data-fls-btn="" href="/news" class="btn">
+														<span>View All stats</span>
+													</a>
+												</div>
+											</div>
+										</section>
+										<section class="team-players">
+											<div class="">
+												<div class="team-players__body">
+													<div data-fls-title="" class="title__wrapper">
+														<h3 class="title">Suggested players</h3>
+														<div class="title__btns">
+															<button type="button" class="swiper-button-prev player-prev"></button>
+															<button type="button" class="swiper-button-next player-next"></button>
+														</div>
+													</div>
+													<div data-fls-slider="" class="player__slider swiper">
+														<div class="player__wrapper swiper-wrapper">
+															<div class="player__slide swiper-slide">
+																<a href="/player" class="team-players__item item-players">
+																	<div class="item-players__icon">
+																		<picture>
+																			<img alt="player" src="/assets/img/team/1.webp">
+																		</picture>
+																	</div>
+																	<p class="item-players__name">Bernardo Silva</p>
+																	<p class="item-players__position">Midfielder</p>
+																	<div class="item-players__info">
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																					<img alt="club" src="/assets/img/club/arsenal_logo.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">Mancity</p>
+																		</div>
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<img alt="country" src="/assets/img/icon/ENG.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">ENG</p>
+																		</div>
+																	</div>
+																</a>
+															</div>
+															<div class="player__slide swiper-slide">
+																<a href="/player" class="team-players__item item-players">
+																	<div class="item-players__icon">
+																		<picture>
+																			<img alt="player" src="/assets/img/team/2.webp">
+																		</picture>
+																	</div>
+																	<p class="item-players__name">Bernardo Silva</p>
+																	<p class="item-players__position">Midfielder</p>
+																	<div class="item-players__info">
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																					<img alt="club" src="/assets/img/club/arsenal_logo.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">Mancity</p>
+																		</div>
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<img alt="country" src="/assets/img/icon/ENG.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">ENG</p>
+																		</div>
+																	</div>
+																</a>
+															</div>
+															<div class="player__slide swiper-slide">
+																<a href="/player" class="team-players__item item-players">
+																	<div class="item-players__icon">
+																		<picture>
+																			<img alt="player" src="/assets/img/team/3.webp">
+																		</picture>
+																	</div>
+																	<p class="item-players__name">Bernardo Silva</p>
+																	<p class="item-players__position">Midfielder</p>
+																	<div class="item-players__info">
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																					<img alt="club" src="/assets/img/club/arsenal_logo.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">Mancity</p>
+																		</div>
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<img alt="country" src="/assets/img/icon/ENG.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">ENG</p>
+																		</div>
+																	</div>
+																</a>
+															</div>
+															<div class="player__slide swiper-slide">
+																<a href="/player" class="team-players__item item-players">
+																	<div class="item-players__icon">
+																		<picture>
+																			<img alt="player" src="/assets/img/team/4.webp">
+																		</picture>
+																	</div>
+																	<p class="item-players__name">Bernardo Silva</p>
+																	<p class="item-players__position">Midfielder</p>
+																	<div class="item-players__info">
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																					<img alt="club" src="/assets/img/club/arsenal_logo.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">Mancity</p>
+																		</div>
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<img alt="country" src="/assets/img/icon/ENG.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">ENG</p>
+																		</div>
+																	</div>
+																</a>
+															</div>
+															<div class="player__slide swiper-slide">
+																<a href="/player" class="team-players__item item-players">
+																	<div class="item-players__icon">
+																		<picture>
+																			<img alt="player" src="/assets/img/team/5.webp">
+																		</picture>
+																	</div>
+																	<p class="item-players__name">Bernardo Silva</p>
+																	<p class="item-players__position">Midfielder</p>
+																	<div class="item-players__info">
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																					<img alt="club" src="/assets/img/club/arsenal_logo.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">Mancity</p>
+																		</div>
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<img alt="country" src="/assets/img/icon/ENG.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">ENG</p>
+																		</div>
+																	</div>
+																</a>
+															</div>
+															<div class="player__slide swiper-slide">
+																<a href="/player" class="team-players__item item-players">
+																	<div class="item-players__icon">
+																		<picture>
+																			<img alt="player" src="/assets/img/team/6.webp">
+																		</picture>
+																	</div>
+																	<p class="item-players__name">Bernardo Silva</p>
+																	<p class="item-players__position">Midfielder</p>
+																	<div class="item-players__info">
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																					<img alt="club" src="/assets/img/club/arsenal_logo.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">Mancity</p>
+																		</div>
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<img alt="country" src="/assets/img/icon/ENG.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">ENG</p>
+																		</div>
+																	</div>
+																</a>
+															</div>
+															<div class="player__slide swiper-slide">
+																<a href="/player" class="team-players__item item-players">
+																	<div class="item-players__icon">
+																		<picture>
+																			<img alt="player" src="/assets/img/team/4.webp">
+																		</picture>
+																	</div>
+																	<p class="item-players__name">Bernardo Silva</p>
+																	<p class="item-players__position">Midfielder</p>
+																	<div class="item-players__info">
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																					<img alt="club" src="/assets/img/club/arsenal_logo.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">Mancity</p>
+																		</div>
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<img alt="country" src="/assets/img/icon/ENG.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">ENG</p>
+																		</div>
+																	</div>
+																</a>
+															</div>
+															<div class="player__slide swiper-slide">
+																<a href="/player" class="team-players__item item-players">
+																	<div class="item-players__icon">
+																		<picture>
+																			<img alt="player" src="/assets/img/team/3.webp">
+																		</picture>
+																	</div>
+																	<p class="item-players__name">Bernardo Silva</p>
+																	<p class="item-players__position">Midfielder</p>
+																	<div class="item-players__info">
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																					<img alt="club" src="/assets/img/club/arsenal_logo.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">Mancity</p>
+																		</div>
+																		<div class="item-players__team">
+																			<div class="item-players__team-icon">
+																				<picture>
+																					<img alt="country" src="/assets/img/icon/ENG.webp">
+																				</picture>
+																			</div>
+																			<p class="item-players__team-name">ENG</p>
+																		</div>
+																	</div>
+																</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</section>
+										<section class="home-video">
+											<div class="home-video__container">
+												<div data-fls-title="" class="title__wrapper">
+													<h3 class="title">recent video</h3>
+													<div class="title__btns">
+														<button type="button" class="swiper-button-prev video-prev"></button>
+														<button type="button" class="swiper-button-next video-next"></button>
+													</div>
+												</div>
+												<div data-fls-slider="" class="video__slider swiper">
+													<div class="video__wrapper swiper-wrapper">
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<img alt="post" src="/assets/img/home/h3.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<source media="(max-width: 600px)" srcset="/assets/img/home/h4-600.webp" type="image/webp">
+																		<img alt="post" src="/assets/img/home/h4.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<img alt="post" src="/assets/img/home/h2.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<source media="(max-width: 600px)" srcset="/assets/img/home/h4-600.webp" type="image/webp">
+																		<img alt="post" src="/assets/img/home/h4.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<img alt="post" src="/assets/img/home/h5.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<source media="(max-width: 600px)" srcset="/assets/img/home/c1-600.webp" type="image/webp">
+																		<img alt="post" src="/assets/img/home/c1.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<img alt="post" src="/assets/img/home/c2.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+													</div>
+													<div class="swiper-pagination"></div>
+												</div>
+												<a data-fls-btn="" href="/video" class="btn">
+													<span>View All Videos</span>
+												</a>
+											</div>
+										</section>
+									</div>
+									<!-- Stats -->
+									<div data-fls-spollers="" data-fls-spollers-one="" class="tabs__body">
+										<div class="team-stats">
+											<div class="">
+												<details data-fls-spollers-open="" class="team-stats__body">
+													<summary>
+														<h3 class="team-stats__title">Key Stats</h3>
+													</summary>
+													<div class="team-indicator__rows mb24">
+														<div class="team-indicator__row">
+															<div class="team-indicator__modules">
+																<div class="team-indicator__modules-circle">
+																	<span class="team-indicator__modules-circle-num">4</span>
+																	<span class="team-indicator__modules-circle-text">Total attemps</span>
+																</div>
+																<div class="team-indicator__modules-items">
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco"></div>
+																		<span class="team-indicator__modules-item-descr">Won</span>
+																	</div>
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco team-indicator__modules-item-deco--pink"></div>
+																		<span class="team-indicator__modules-item-descr">Draw</span>
+																	</div>
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco team-indicator__modules-item-deco--cain"></div>
+																		<span class="team-indicator__modules-item-descr">Lost</span>
+																	</div>
+																</div>
+															</div>
+															<div class="team-indicator__items">
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item dfcfsfs">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+															</div>
+														</div>
+													</div>
+												</details>
+											</div>
+										</div>
+										<div class="team-stats">
+											<div class="">
+												<details class="team-stats__body">
+													<summary data-fls-spollers-close="">
+														<h3 class="team-stats__title">Attacking</h3>
+													</summary>
+													<div class="team-indicator__rows mb24">
+														<div class="team-indicator__row">
+															<div class="team-indicator__modules">
+																<div class="team-indicator__modules-circle">
+																	<span class="team-indicator__modules-circle-num">4</span>
+																	<span class="team-indicator__modules-circle-text">Total attemps</span>
+																</div>
+																<div class="team-indicator__modules-items">
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco"></div>
+																		<span class="team-indicator__modules-item-descr">Won</span>
+																	</div>
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco team-indicator__modules-item-deco--pink"></div>
+																		<span class="team-indicator__modules-item-descr">Draw</span>
+																	</div>
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco team-indicator__modules-item-deco--cain"></div>
+																		<span class="team-indicator__modules-item-descr">Lost</span>
+																	</div>
+																</div>
+															</div>
+															<div class="team-indicator__items">
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+															</div>
+														</div>
+														<div class="team-indicator__row">
+															<div class="team-indicator__modules">
+																<div class="team-indicator__modules-circle">
+																	<span class="team-indicator__modules-circle-num">4</span>
+																	<span class="team-indicator__modules-circle-text">Total attemps</span>
+																</div>
+																<div class="team-indicator__modules-items">
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco"></div>
+																		<span class="team-indicator__modules-item-descr">Won</span>
+																	</div>
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco team-indicator__modules-item-deco--pink"></div>
+																		<span class="team-indicator__modules-item-descr">Draw</span>
+																	</div>
+																	<div class="team-indicator__modules-item">
+																		<span class="team-indicator__modules-item-num">2</span>
+																		<div class="team-indicator__modules-item-deco team-indicator__modules-item-deco--cain"></div>
+																		<span class="team-indicator__modules-item-descr">Lost</span>
+																	</div>
+																</div>
+															</div>
+															<div class="team-indicator__items">
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+															</div>
+														</div>
+													</div>
+												</details>
+											</div>
+										</div>
+										<div class="team-stats">
+											<div class="">
+												<details class="team-stats__body">
+													<summary data-fls-spollers-close="">
+														<h3 class="team-stats__title">Attacking</h3>
+													</summary>
+													<div class="team-indicator__rows mb24">
+														<div class="team-indicator__row team-indicator__row--one">
+															<!--
+<div class="team-indicator__modules">
+<div class="team-indicator__modules-circle">
+<span class="team-indicator__modules-circle-num"
+>4</span
+><span class="team-indicator__modules-circle-text"
+>Total attemps</span
+>
+</div>
+<div class="team-indicator__modules-items">
+<div class="team-indicator__modules-item">
+<span class="team-indicator__modules-item-num"
+>2</span
+>
+<div
+class="team-indicator__modules-item-deco"
+></div>
+<span class="team-indicator__modules-item-descr"
+>Won</span
+>
+</div>
+<div class="team-indicator__modules-item">
+<span class="team-indicator__modules-item-num"
+>2</span
+>
+<div
+class="team-indicator__modules-item-deco team-indicator__modules-item-deco--pink"
+></div>
+<span class="team-indicator__modules-item-descr"
+>Draw</span
+>
+</div>
+<div class="team-indicator__modules-item">
+<span class="team-indicator__modules-item-num"
+>2</span
+>
+<div
+class="team-indicator__modules-item-deco team-indicator__modules-item-deco--cain"
+></div>
+<span class="team-indicator__modules-item-descr"
+>Lost</span
+>
+</div>
+</div>
+</div>
+-->
+															<div class="team-indicator__items">
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+																<div class="team-indicator__item">
+																	<p class="team-indicator__item-value">10</p>
+																	<p class="team-indicator__item-type">Goals</p>
+																	<p class="team-indicator__item-descr">2 avg. per match</p>
+																</div>
+															</div>
+														</div>
+													</div>
+												</details>
+											</div>
+										</div>
+									</div>
+									<!-- Matches -->
+									<div class="tabs__body">
+										<section class="team-results">
+											<div class="team-results__body">
+												<div data-fls-title="" class="title__wrapper">
+													<h3 class="title">Matches</h3>
+												</div>
+												<div class="team-results__blocks">
+													<div class="team-results__block">
+														<h5 class="team-results__date">Upcoming matches</h5>
+														<div class="team-results__elems">
+															<div class="player-matches__item elem-matches">
+																<div class="elem-matches__body">
+																	<div class="elem-matches__location">
+																		<div class="elem-matches__location-icon">
+																			<img src="/assets/img/icon/lch1.svg" alt="league">
+																		</div>
+																		<div class="elem-matches__location-content">
+																			<p class="elem-matches__location-name">UEFA League Champions</p>
+																			<div class="elem-matches__location-date">
+																				<p class="elem-matches__location-day">Wed</p>
+																				<p class="elem-matches__location-day">10 Dec 2025</p>
+																				<p class="elem-matches__location-day">League phase</p>
+																			</div>
+																		</div>
+																	</div>
+																	<div class="elem-matches__match">
+																		<div class="elem-matches__team">
+																			<div class="elem-matches__team-icon">
+																				<picture>
+																					<img alt="club" src="/assets/img/club/mancity.webp">
+																				</picture>
+																			</div>
+																			<p class="elem-matches__team-name">Man City</p>
+																		</div>
+																		<div class="elem-matches__scores">
+																			<p class="elem-matches__score">22</p>
+																			<p class="elem-matches__score">-</p>
+																			<p class="elem-matches__score">00</p>
+																		</div>
+																		<div class="elem-matches__team">
+																			<div class="elem-matches__team-icon">
+																				<picture>
+																					<img alt="club" src="/assets/img/club/barselona.webp">
+																				</picture>
+																			</div>
+																			<p class="elem-matches__team-name">Barselona</p>
+																		</div>
+																	</div>
+																	<div class="elem-matches__btns">
+																		<a data-fls-btn="" href="/news" class="btn">
+																			<span>Match Center</span>
+																		</a>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+													<div class="team-results__block">
+														<h5 class="team-results__date">Previous matches</h5>
+														<div class="player-matches__item elem-matches">
+															<div class="elem-matches__body">
+																<div class="elem-matches__location">
+																	<div class="elem-matches__location-icon">
+																		<img src="/assets/img/icon/lch1.svg" alt="league">
+																	</div>
+																	<div class="elem-matches__location-content">
+																		<p class="elem-matches__location-name">UEFA League Champions</p>
+																		<div class="elem-matches__location-date">
+																			<p class="elem-matches__location-day">Wed</p>
+																			<p class="elem-matches__location-day">10 Dec 2025</p>
+																			<p class="elem-matches__location-day">League phase</p>
+																		</div>
+																	</div>
+																</div>
+																<div class="elem-matches__match">
+																	<div class="elem-matches__team">
+																		<div class="elem-matches__team-icon">
+																			<picture>
+																				<img alt="club" src="/assets/img/club/mancity.webp">
+																			</picture>
+																		</div>
+																		<p class="elem-matches__team-name">Man City</p>
+																	</div>
+																	<div class="elem-matches__scores">
+																		<p class="elem-matches__score">3</p>
+																		<p class="elem-matches__score">-</p>
+																		<p class="elem-matches__score">1</p>
+																	</div>
+																	<div class="elem-matches__team">
+																		<div class="elem-matches__team-icon">
+																			<picture>
+																				<img alt="club" src="/assets/img/club/barselona.webp">
+																			</picture>
+																		</div>
+																		<p class="elem-matches__team-name">Barselona</p>
+																	</div>
+																</div>
+																<div class="elem-matches__btns">
+																	<a data-fls-btn="" href="/news" class="btn">
+																		<span>Match Center</span>
+																	</a>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</section>
+									</div>
+									<!-- News -->
+									<div class="tabs__body">
+										<section class="home-news">
+											<div class="">
+												<div data-fls-title="" class="title__wrapper">
+													<h3 class="title">Latest News</h3>
+												</div>
+												<div class="home-news__items">
+													<!--
+<div class="home-news__item item-news item-news--big">
+<a href="/post" class="item-news__image">
+<img src="@img/home/h3.webp" alt="post" />
+</a>
+<div class="item-news__content">
+<h3>
+<a href="/post" class="item-news__title"
+>Eze living Arsenal dream</a
+>
+</h3>
+<p class="item-news__descr">
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+rerum aperiam eum sunt doloribus aliquid!.
+</p>
+</div>
+</div>
+-->
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/h3.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">Lorem ipsum dolor sit amet consectetur adipisicing elit. .</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/h2.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">
+																Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+                          rerum aperiam eum sunt doloribus aliquid!.
+															</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<source media="(max-width: 600px)" srcset="/assets/img/home/h4-600.webp" type="image/webp">
+																<img alt="post" src="/assets/img/home/h4.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">Lorem ipsum dolor sit amet consectetur adipisicing elit. .</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/h5.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">
+																Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+                          rerum aperiam eum sunt doloribus aliquid!.
+															</p>
+														</div>
+													</div>
+													<!--
+<div class="home-news__item item-news item-news--big">
+<a href="/post" class="item-news__image">
+<img src="@img/home/h3.webp" alt="post" />
+</a>
+<div class="item-news__content">
+<h3>
+<a href="/post" class="item-news__title"
+>Eze living Arsenal dream</a
+>
+</h3>
+<p class="item-news__descr">
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+rerum aperiam eum sunt doloribus aliquid!.
+</p>
+</div>
+</div>
+<div class="home-news__item item-news item-news--big">
+<a href="/post" class="item-news__image">
+<img src="@img/home/h3.webp" alt="post" />
+</a>
+<div class="item-news__content">
+<h3>
+<a href="/post" class="item-news__title"
+>Eze living Arsenal dream</a
+>
+</h3>
+<p class="item-news__descr">
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+rerum aperiam eum sunt doloribus aliquid!.
+</p>
+</div>
+</div>
+-->
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<source media="(max-width: 600px)" srcset="/assets/img/home/c1-600.webp" type="image/webp">
+																<img alt="post" src="/assets/img/home/c1.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">Lorem ipsum dolor sit amet consectetur adipisicing elit. .</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/c2.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">
+																Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+                          rerum aperiam eum sunt doloribus aliquid!.
+															</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/c3.avif">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">Lorem ipsum dolor sit amet consectetur adipisicing elit. .</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/c3.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">
+																Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+                          rerum aperiam eum sunt doloribus aliquid!.
+															</p>
+														</div>
+													</div>
+													<!--
+<div class="home-news__item item-news item-news--big">
+<a href="/post" class="item-news__image">
+<img src="@img/home/h3.webp" alt="post" />
+</a>
+<div class="item-news__content">
+<h3>
+<a href="/post" class="item-news__title"
+>Eze living Arsenal dream</a
+>
+</h3>
+<p class="item-news__descr">
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+rerum aperiam eum sunt doloribus aliquid!.
+</p>
+</div>
+</div>
+-->
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/h3.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">Lorem ipsum dolor sit amet consectetur adipisicing elit. .</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/h2.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">
+																Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+                          rerum aperiam eum sunt doloribus aliquid!.
+															</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<source media="(max-width: 600px)" srcset="/assets/img/home/h4-600.webp" type="image/webp">
+																<img alt="post" src="/assets/img/home/h4.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">Lorem ipsum dolor sit amet consectetur adipisicing elit. .</p>
+														</div>
+													</div>
+													<div class="home-news__item item-news">
+														<a href="/post" class="item-news__image">
+															<picture>
+																<img alt="post" src="/assets/img/home/h5.webp">
+															</picture>
+														</a>
+														<div class="item-news__content">
+															<h3>
+																<a href="/post" class="item-news__title">Eze living Arsenal dream</a>
+															</h3>
+															<p class="item-news__descr">
+																Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+                          rerum aperiam eum sunt doloribus aliquid!.
+															</p>
+														</div>
+													</div>
+												</div>
+												<a data-fls-btn="" href="/news" class="btn">
+													<span>View More News</span>
+												</a>
+											</div>
+										</section>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__navigation">
+						<div class="footer__logo">
+							<a href="" class="footer__logo-image">
+								<picture>
+									<img alt="logo" src="/assets/img/logo/logo1-removebg-preview.webp">
+								</picture>
+								<!-- <img src="@img/logo_dark.svg" alt="logo" /> -->
+							</a>
+						</div>
+						<div data-fls-spollers="479.98, max" data-fls-spollers-one="" class="footer__nav">
+							<details data-fls-spollers-open="" class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary>
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+						</div>
+					</div>
+					<div class="footer__services">
+						<ul class="footer__services-menu">
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Privacy</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Terms and conditions</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Cookie policy</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Cookie Settings</a>
+							</li>
+						</ul>
+					</div>
+					<div class="footer__copyright">
+						<p class="footer__copyright-txt">© 1998-2025 UEFA. All rights reserved.</p>
+						<p class="footer__copyright-txt">
+							The UEFA word, the UEFA logo and all marks related to UEFA competitions,
+        are protected by trademarks and/or copyright of UEFA. No use for
+        commercial purposes may be made of such trademarks. Use of UEFA.com
+        signifies your agreement to the Terms and Conditions and Privacy Policy.
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

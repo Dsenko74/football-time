@@ -1,0 +1,1802 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="/assets/img/favicon.ico">
+		<title>review</title>
+		<script type="module" crossorigin="" src="/js/review.min.js?v=1773993085376"></script>
+		<link rel="modulepreload" crossorigin="" href="/js/common.min.js?v=1773993085376">
+		<link rel="modulepreload" crossorigin="" href="/js/main.min.js?v=1773993085376">
+		<link rel="modulepreload" crossorigin="" href="/js/tabs.min.js?v=1773993085376">
+		<link rel="modulepreload" crossorigin="" href="/js/select.min.js?v=1773993085376">
+		<link rel="modulepreload" crossorigin="" href="/js/title.min.js?v=1773993085376">
+		<link rel="modulepreload" crossorigin="" href="/js/slider.min.js?v=1773993085376">
+		<link rel="modulepreload" crossorigin="" href="/js/play.min.js?v=1773993085376">
+		<link rel="modulepreload" crossorigin="" href="/js/btn.min.js?v=1773993085376">
+		<link rel="modulepreload" crossorigin="" href="/js/breadcrumbs.min.js?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/main.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/tabs.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/select.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/title.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/slider.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/play.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/btn.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/breadcrumbs.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/review.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/index.min.css?v=1773993085376">
+		<link rel="stylesheet" crossorigin="" href="/css/standings.min.css?v=1773993085376">
+	</head>
+	<body>
+		<div class="wrapper">
+			<!--
+data-fls-header
+data-fls-header-scroll
+data-fls-header-scroll-show="3000"
+-->
+			<header class="header" data-fls-header="" data-fls-header-scroll="" data-fls-header-scroll-show="">
+				<div class="header__container">
+					<a class="header__logo link_base dfrcc" href="/">
+						<picture>
+							<img class="img" alt="Logo" src="/assets/img/logo/logo1-removebg-preview.webp">
+						</picture>
+						<!-- <img class="img" src="@img/logotype_dark.svg" alt="Logo"/> -->
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="/" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="/news" class="menu__link">News</a>
+								</li>
+								<li class="menu__item">
+									<a href="/video" class="menu__link">Video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post" class="menu__link">Post</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post-video" class="menu__link">Post-video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/standings" class="menu__link">Standings</a>
+								</li>
+								<li class="menu__item">
+									<a href="/results" class="menu__link">Results</a>
+								</li>
+								<li class="menu__item">
+									<a href="/review" class="menu__link menu__link--active">Review</a>
+								</li>
+								<li class="menu__item">
+									<a href="/teams" class="menu__link">Teams</a>
+								</li>
+								<li class="menu__item">
+									<a href="/team" class="menu__link">Team</a>
+								</li>
+								<li class="menu__item">
+									<a href="/player" class="menu__link">Player</a>
+								</li>
+								<li class="menu__item">
+									<a href="/privacy" class="menu__link">Privacy Policy</a>
+								</li>
+								<li class="menu__item">
+									<a href="/contacts" class="menu__link">Contacts</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main data-fls-tabs="" data-fls-tabs-animate="1000" class="page page--review review-tabs tabs">
+				<section class="review-banner">
+					<div class="review-banner__container">
+						<div class="review-banner__body">
+							<div class="review-banner__info">
+								<div class="review-banner__data">
+									<p class="review-banner__day">Yerstarday</p>
+									<p class="review-banner__phase">League phase</p>
+									<p class="review-banner__matchday">Matchday 5</p>
+								</div>
+								<div class="review-banner__location">
+									<p class="review-banner__stad">City of Manchester Stadium</p>
+									<p class="review-banner__city">Manchester</p>
+								</div>
+								<div class="review-banner__match">
+									<a href="/team" class="review-banner__team">
+										<p class="review-banner__team-name">Man City</p>
+										<div class="review-banner__team-image">
+											<picture>
+												<img alt="club" src="/assets/img/club/manchester.webp">
+											</picture>
+										</div>
+									</a>
+									<div class="review-banner__scores">
+										<p class="review-banner__score">0</p>
+										<p class="review-banner__score">-</p>
+										<p class="review-banner__score">2</p>
+									</div>
+									<a href="/team" class="review-banner__team">
+										<p class="review-banner__team-name">Baeyer</p>
+										<div class="review-banner__team-image">
+											<picture>
+												<img alt="club" src="/assets/img/club/Bayer.webp">
+											</picture>
+										</div>
+									</a>
+								</div>
+								<div class="review-banner__goals">
+									<div class="review-banner__goal"></div>
+									<div class="review-banner__goal">
+										<div class="review-banner__goal-row">
+											<p class="review-banner__goal-author --icon-ball">Lookman</p>
+											<p class="review-banner__goal-time">60'</p>
+										</div>
+										<div class="review-banner__goal-row">
+											<p class="review-banner__goal-author">Lookman</p>
+											<p class="review-banner__goal-time">60'</p>
+										</div>
+										<div class="review-banner__goal-row">
+											<p class="review-banner__goal-author">Lookman</p>
+											<p class="review-banner__goal-time">60'</p>
+										</div>
+									</div>
+								</div>
+								<nav data-fls-tabs-titles="" class="tabs__navigation review-tabs__navigation">
+									<button type="button" class="tabs__title --tab-active">Updates</button>
+									<button type="button" class="tabs__title">Match Info</button>
+									<button type="button" class="tabs__title">Stats</button>
+									<button type="button" class="tabs__title">Table</button>
+									<button type="button" class="tabs__title">Timeline</button>
+								</nav>
+							</div>
+							<div class="review-banner__image">
+								<picture>
+									<source media="(max-width: 600px)" srcset="/assets/img/review/manchester_city_v_bayer_04_leverkusen_-_uefa_champions_league_2025_26_league_phase_md5-600.avif" type="image/avif">
+									<img alt="Image" src="/assets/img/review/manchester_city_v_bayer_04_leverkusen_-_uefa_champions_league_2025_26_league_phase_md5.avif">
+								</picture>
+							</div>
+						</div>
+					</div>
+				</section>
+				<div class="breadcrumbs__container">
+					<nav data-fls-breadcrumbs="" class="breadcrumbs">
+						<ul class="breadcrumbs-body">
+							<li class="breadcrumbs-item">
+								<a href="/" class="breadcrumbs-link">Home</a>
+							</li>
+							<li class="breadcrumbs-item">
+								<a href="/review" class="breadcrumbs-link">Review</a>
+							</li>
+							<li class="breadcrumbs-item">
+								<a href="/review" class="breadcrumbs-link">Mancity vs bayer</a>
+							</li>
+						</ul>
+					</nav>
+				</div>
+				<div data-fls-tabs-body="" class="tabs__content">
+					<!-- updates -->
+					<div class="tabs__body">
+						<div class="review">
+							<div class="review__container">
+								<div class="review__body">
+									<div class="review-main">
+										<section class="home-moments">
+											<div class="home-moments__container">
+												<div data-fls-title="" class="title__wrapper">
+													<h3 class="title">Events</h3>
+													<div class="title__btns">
+														<button type="button" class="swiper-button-prev moments-prev"></button>
+														<button type="button" class="swiper-button-next moments-next"></button>
+													</div>
+												</div>
+												<div data-fls-slider="" class="moments__slider swiper">
+													<div class="moments__wrapper swiper-wrapper">
+														<!-- Слайд -->
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/638995790943974436_image_thumbnail_webp.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/m1.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/m2.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/m3.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/m4.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/m5.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/m1.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/m2.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+														<div class="moments__slide swiper-slide">
+															<a href="/video" class="home-moments__item">
+																<picture>
+																	<img alt="video" src="/assets/img/home/m3.webp">
+																</picture>
+																<h5 class="home-moments__item-title">David Neres ⚽</h5>
+																<p class="home-moments__item-new">new</p>
+															</a>
+														</div>
+													</div>
+													<div class="swiper-pagination"></div>
+												</div>
+											</div>
+										</section>
+										<section class="home-video">
+											<div class="home-video__container">
+												<div data-fls-title="" class="title__wrapper">
+													<h3 class="title">recent video</h3>
+													<div class="title__btns">
+														<button type="button" class="swiper-button-prev video-prev"></button>
+														<button type="button" class="swiper-button-next video-next"></button>
+													</div>
+												</div>
+												<div data-fls-slider="" class="video__slider swiper">
+													<div class="video__wrapper swiper-wrapper">
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<img alt="post" src="/assets/img/home/h3.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<source media="(max-width: 600px)" srcset="/assets/img/home/h4-600.webp" type="image/webp">
+																		<img alt="post" src="/assets/img/home/h4.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<img alt="post" src="/assets/img/home/h2.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<source media="(max-width: 600px)" srcset="/assets/img/home/h4-600.webp" type="image/webp">
+																		<img alt="post" src="/assets/img/home/h4.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<img alt="post" src="/assets/img/home/h5.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<source media="(max-width: 600px)" srcset="/assets/img/home/c1-600.webp" type="image/webp">
+																		<img alt="post" src="/assets/img/home/c1.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+														<div class="video__slide swiper-slide">
+															<div class="home-highlights__item item-video">
+																<div class="item-video__image">
+																	<picture>
+																		<img alt="post" src="/assets/img/home/c2.webp">
+																	</picture>
+																	<a data-fls-play="" href="/post-video" class="play">
+																		<p class="play__duration --icon-play">01:59</p>
+																	</a>
+																</div>
+																<div class="item-video__content">
+																	<p class="item-video__date">06/11/2025</p>
+																	<h3>
+																		<a href="/post" class="item-video__title">
+																			Eze living Arsenal dream Eze living Arsenal
+                                dream
+																		</a>
+																	</h3>
+																</div>
+															</div>
+														</div>
+													</div>
+													<div class="swiper-pagination"></div>
+												</div>
+												<a data-fls-btn="" href="/video" class="btn">
+													<span>View All Videos</span>
+												</a>
+											</div>
+										</section>
+									</div>
+									<div class="review-sidebar">
+										<div class="review-sidebar__body">
+											<div class="review-player">
+												<div class="review-player__head">
+													<div class="review-player__content">
+														<div class="review-player__image">
+															<picture>
+																<img alt="" src="/assets/img/review/250117705.webp">
+															</picture>
+														</div>
+														<div class="review-player__name">Vasya Pupkin</div>
+														<div class="review-player__team">Barselona</div>
+													</div>
+													<h5 class="review-player__label">Player of the match</h5>
+												</div>
+												<div class="review-player__items">
+													<div class="review-player__item">
+														<p class="review-player__item-type">Minutes played</p>
+														<p class="review-player__item-value">90'</p>
+													</div>
+													<div class="review-player__item">
+														<p class="review-player__item-type">Minutes played</p>
+														<p class="review-player__item-value">90'</p>
+													</div>
+													<div class="review-player__item">
+														<p class="review-player__item-type">Minutes played</p>
+														<p class="review-player__item-value">90'</p>
+													</div>
+													<div class="review-player__item">
+														<p class="review-player__item-type">Minutes played</p>
+														<p class="review-player__item-value">90'</p>
+													</div>
+													<div class="review-player__item">
+														<p class="review-player__item-type">Top speed (km/h)</p>
+														<p class="review-player__item-value">31.2km/h</p>
+													</div>
+												</div>
+											</div>
+											<div class="review-substitutes">
+												<h5 class="review-substitutes__title">Substitutes</h5>
+												<div class="review-substitutes__teams">
+													<div class="review-substitutes__team">
+														<div class="review-substitutes__label">
+															<div class="review-substitutes__label-icon">
+																<picture>
+																	<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+																	<img alt="team" src="/assets/img/club/arsenal_logo.webp">
+																</picture>
+															</div>
+															<a href="/team" class="review-substitutes__label-team">Arsenal</a>
+														</div>
+														<div class="review-substitutes__players">
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+														</div>
+													</div>
+													<div class="review-substitutes__team">
+														<div class="review-substitutes__label">
+															<div class="review-substitutes__label-icon">
+																<picture>
+																	<img alt="team" src="/assets/img/club/barselona.webp">
+																</picture>
+															</div>
+															<a href="/team" class="review-substitutes__label-team">Barselona</a>
+														</div>
+														<div class="review-substitutes__players">
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+															<a href="/player" class="review-substitutes__player">
+																<div class="review-substitutes__player-num">
+																	<span>33</span>
+																</div>
+																<p class="review-substitutes__player-name">Glahl</p>
+															</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- matchinfo -->
+					<div class="tabs__body">
+						<section class="review-info">
+							<div class="review-info__container">
+								<div class="review-info__stad">
+									<div class="review-info__image">
+										<picture>
+											<source media="(max-width: 600px)" srcset="/assets/img/review/stad-600.avif" type="image/avif">
+											<img alt="stad" src="/assets/img/review/stad.avif">
+										</picture>
+										<div class="review-info__content">
+											<h5 class="review-info__title">Frankfurt Stadion</h5>
+											<p class="review-info__subtitle">Frankfurt am Main</p>
+										</div>
+									</div>
+								</div>
+								<div class="review-info__referees">
+									<div class="review-info__referees-title">Referees</div>
+									<div class="review-info__referees-items">
+										<div class="review-info__referees-item item-referees">
+											<div class="item-referees__icon">
+												<picture>
+													<img alt="referee" src="/assets/img/review/referee.avif">
+												</picture>
+											</div>
+											<div class="item-referees__content">
+												<h5 class="item-referees__title">Referee</h5>
+												<div class="item-referees__info">
+													<p class="item-referees__name">Chris Kavanagh</p>
+													<p class="item-referees_nationality">ENG</p>
+												</div>
+											</div>
+										</div>
+										<div class="review-info__referees-item item-referees">
+											<div class="item-referees__content">
+												<h5 class="item-referees__title">Assistant referees</h5>
+												<div class="item-referees__info">
+													<p class="item-referees__name">Chris Kavanagh</p>
+													<p class="item-referees_nationality">ENG</p>
+												</div>
+												<div class="item-referees__info">
+													<p class="item-referees__name">Chris Kavanagh</p>
+													<p class="item-referees_nationality">ENG</p>
+												</div>
+											</div>
+										</div>
+										<div class="review-info__referees-item item-referees">
+											<div class="item-referees__content">
+												<h5 class="item-referees__title">Assistant referees</h5>
+												<div class="item-referees__info">
+													<p class="item-referees__name">Chris Kavanagh</p>
+													<p class="item-referees_nationality">ENG</p>
+												</div>
+												<div class="item-referees__info">
+													<p class="item-referees__name">Chris Kavanagh</p>
+													<p class="item-referees_nationality">ENG</p>
+												</div>
+											</div>
+										</div>
+										<div class="review-info__referees-item item-referees">
+											<div class="item-referees__content">
+												<h5 class="item-referees__title">Assistant referees</h5>
+												<div class="item-referees__info">
+													<p class="item-referees__name">Chris Kavanagh</p>
+													<p class="item-referees_nationality">ENG</p>
+												</div>
+											</div>
+										</div>
+										<div class="review-info__referees-item item-referees">
+											<div class="item-referees__content">
+												<h5 class="item-referees__title">Assistant referees</h5>
+												<div class="item-referees__info">
+													<p class="item-referees__name">Chris Kavanagh</p>
+													<p class="item-referees_nationality">ENG</p>
+												</div>
+												<div class="item-referees__info">
+													<p class="item-referees__name">Chris Kavanagh</p>
+													<p class="item-referees_nationality">ENG</p>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+					<!-- stats -->
+					<div class="tabs__body">
+						<section class="review-stat">
+							<div class="review-stat__container">
+								<div data-fls-spollers="" data-fls-spollers-one="" class="review-stat__blocks">
+									<details data-fls-watcher="" data-fls-spollers-open="" class="review-stat__block">
+										<summary>
+											<h3 class="review-stat__title">Key stats</h3>
+										</summary>
+										<div class="review-stat__items">
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<div class="conic__inner">
+														<div data-fls-conic="" class="conic conic--win">
+															<div class="conic__wrap">
+																<span data-fls-digcounter="" class="">12</span>
+															</div>
+														</div>
+													</div>
+													<p class="item-stat__type">Total attemps %</p>
+													<div class="conic__inner">
+														<div data-fls-conic="" class="conic">
+															<div class="conic__wrap">
+																<span data-fls-digcounter="" class="">36</span>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w40"></div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w50"></div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w70"></div>
+												</div>
+											</div>
+										</div>
+									</details>
+									<details data-fls-watcher="" class="review-stat__block">
+										<summary data-fls-spollers-close="">
+											<h3 class="review-stat__title">Key stats</h3>
+										</summary>
+										<div class="review-stat__items">
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<div class="conic__inner">
+														<div data-fls-conic="" class="conic conic--win">
+															<div class="conic__wrap">
+																<span data-fls-digcounter="" class="">12</span>
+															</div>
+														</div>
+													</div>
+													<p class="item-stat__type">Total attemps %</p>
+													<div class="conic__inner">
+														<div data-fls-conic="" class="conic">
+															<div class="conic__wrap">
+																<span data-fls-digcounter="" class="">36</span>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">91</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w40"></div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w50"></div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w70"></div>
+												</div>
+											</div>
+										</div>
+									</details>
+									<details data-fls-watcher="" class="review-stat__block">
+										<summary data-fls-spollers-close="">
+											<h3 class="review-stat__title">Key stats</h3>
+										</summary>
+										<div class="review-stat__items">
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<div class="conic__inner">
+														<div data-fls-conic="" class="conic conic--win">
+															<div class="conic__wrap">
+																<span data-fls-digcounter="" class="">12</span>
+															</div>
+														</div>
+													</div>
+													<p class="item-stat__type">Total attemps %</p>
+													<div class="conic__inner">
+														<div data-fls-conic="" class="conic">
+															<div class="conic__wrap">
+																<span data-fls-digcounter="" class="">36</span>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">91</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w40"></div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w50"></div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w70"></div>
+												</div>
+											</div>
+										</div>
+									</details>
+									<details data-fls-watcher="" class="review-stat__block">
+										<summary data-fls-spollers-close="">
+											<h3 class="review-stat__title">Key stats</h3>
+										</summary>
+										<div class="review-stat__items">
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<div class="conic__inner">
+														<div data-fls-conic="" class="conic conic--win">
+															<div class="conic__wrap">
+																<span data-fls-digcounter="" class="">12</span>
+															</div>
+														</div>
+													</div>
+													<p class="item-stat__type">Total attemps %</p>
+													<div class="conic__inner">
+														<div data-fls-conic="" class="conic">
+															<div class="conic__wrap">
+																<span data-fls-digcounter="" class="">36</span>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">91</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w40"></div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w50"></div>
+												</div>
+											</div>
+											<div class="review-stat__item item-stat">
+												<div class="item-stat__head">
+													<p data-fls-digcounter="" class="item-stat__value">9</p>
+													<p class="item-stat__type">Total attemps</p>
+													<p data-fls-digcounter="" class="item-stat__value">21</p>
+												</div>
+												<div class="item-stat-dividers">
+													<div class="item-stat-divider item-stat-divider--winner"></div>
+													<div class="item-stat-divider w70"></div>
+												</div>
+											</div>
+										</div>
+									</details>
+								</div>
+							</div>
+						</section>
+					</div>
+					<!-- table -->
+					<div class="tabs__body">
+						<section class="standings mt24">
+							<div class="standings__container">
+								<div data-fls-title="" class="title__wrapper">
+									<h3 class="title">Standings</h3>
+								</div>
+								<div data-fls-select-one="" class="standings__btns">
+									<select name="form[]" data-fls-select="" data-fls-select-modif="schedule">
+										<option value="1" selected>2025</option>
+										<option value="2">2024</option>
+										<option value="3">2023</option>
+										<option value="4">2022</option>
+										<option value="2">2021</option>
+										<option value="3">2020</option>
+										<option value="4">2019</option>
+									</select>
+									<select name="form[]" data-fls-select="" data-fls-select-modif="schedule">
+										<option value="1" selected>MatchDay 1</option>
+										<option value="2">MatchDay 2</option>
+										<option value="3">MatchDay 3</option>
+										<option value="4">MatchDay 4</option>
+										<option value="2">MatchDay 5</option>
+										<option value="3">MatchDay 6</option>
+									</select>
+									<select name="form[]" data-fls-select="" data-fls-select-modif="schedule">
+										<option value="1" selected>Team</option>
+										<option value="2">barselona</option>
+										<option value="3">LaLiga</option>
+										<option value="4">Bundesliga</option>
+										<option value="2">Ligue 1</option>
+										<option value="3">Mexico</option>
+									</select>
+								</div>
+								<div class="tables__overflow">
+									<table class="tables w100pc">
+										<thead>
+											<tr class="tables-row tables-row--head">
+												<th class="dfrcc">
+													<span>Position</span>
+												</th>
+												<th class="dfrc">Team</th>
+												<th class="dfrcc">M</th>
+												<th class="dfrcc">W</th>
+												<th class="dfrcc">D</th>
+												<th class="dfrcc">L</th>
+												<th class="dfrcc">GF</th>
+												<th class="dfrcc">GA</th>
+												<th class="dfrcc">GD</th>
+												<th class="dfrcc">P</th>
+												<th class="dfrcc">F</th>
+											</tr>
+										</thead>
+										<tbody class="tables-rows">
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num tables-row__num--green">1</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" alt="Team Icon" src="/assets/img/club/1.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">FC Bayern München</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num tables-row__num--greenLight">2</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/2.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">Bayer 04 Leverkusen</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num tables-row__num--greenLight">3</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/3.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">Eintracht Frankfurt</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num tables-row__num--lithgYellow">4</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<source media="(max-width: 600px)" srcset="/assets/img/club/4-600.webp" type="image/webp">
+															<img class="img" src="/assets/img/club/4.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">Borussia Dortmund</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num tables-row__num--lithgYellow">5</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/5.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">SC Freiburg</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num">6</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/6.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">FSV Mainz 05</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num">7</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/7.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">RB Leipzig</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num">8</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/8.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">SV Werder Bremen</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num">9</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/9.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">VfB Stuttgart</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num tables-row__num--lightred">10</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/Bayer.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">Borussia Mönchengladbach</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num tables-row__num--lightred">11</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<source media="(max-width: 600px)" srcset="/assets/img/club/arsenal_logo-600.webp" type="image/webp">
+															<img class="img" src="/assets/img/club/arsenal_logo.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">VfL Wolfsburg</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+											<tr class="tables-row">
+												<td class="dfrcc tables-row__num tables-row__num--lightred">12</td>
+												<td class="tables-row__team dfrcfs cg10">
+													<div class="tables-row__team-icon dfrcc">
+														<picture>
+															<img class="img" src="/assets/img/club/atletico.webp">
+														</picture>
+													</div>
+													<a class="link_base tables-row__team-name fc_deepblue" href="#">FC Augsburg</a>
+												</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">30</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">20</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">10</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">0</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">61</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">19</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">42</td>
+												<td class="tables-row__txt dfrcc fc_deepblue">70</td>
+												<td class="tables-row__items cg5">
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--gray"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--red"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">w</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+													<div class="tables-row__item dfccsb">
+														<span class="tables-row__item-txt fc_gray">d</span>
+														<div class="tables-row__item-ind tables-row__item-ind--green"></div>
+													</div>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+							</div>
+						</section>
+					</div>
+					<!-- timeline -->
+					<div class="tabs__body">
+						<section class="review-timeline">
+							<div class="review-timeline__container">
+								<div class="review-timeline__body">
+									<div class="review-timeline__time">Full time</div>
+									<div class="review-timeline__divider"></div>
+									<div class="review-timeline__addtime">+3`</div>
+									<div class="review-timeline__divider"></div>
+									<div class="review-timeline__events">
+										<div class="review-timeline__event event-review">
+											<div class="event-review__time">82`</div>
+											<div class="event-review__deco">
+												<picture>
+													<img alt="ball" src="/assets/img/icon/ball.webp">
+												</picture>
+											</div>
+											<div class="event-review__info">
+												<a href="" class="event-review__player">Sulemana</a>
+												<div class="event-review__event">on for Lookman</div>
+											</div>
+										</div>
+										<div class="review-timeline__divider"></div>
+										<div class="review-timeline__event event-review">
+											<div class="event-review__info">
+												<a href="" class="event-review__player">Sulemana</a>
+												<div class="event-review__event">on for Lookman</div>
+											</div>
+											<div class="event-review__deco">
+												<picture>
+													<img alt="ball" src="/assets/img/icon/change.webp">
+												</picture>
+											</div>
+											<div class="event-review__time">82`</div>
+										</div>
+										<div class="review-timeline__divider"></div>
+										<div class="review-timeline__event event-review">
+											<div class="event-review__info">
+												<a href="" class="event-review__player">Sulemana</a>
+												<div class="event-review__event">on for Lookman</div>
+											</div>
+											<div class="event-review__deco event-review__deco--12">
+												<picture>
+													<img alt="card" src="/assets/img/icon/ycard.webp">
+												</picture>
+											</div>
+											<div class="event-review__time">82`</div>
+										</div>
+										<div class="review-timeline__divider"></div>
+										<div class="review-timeline__event event-review">
+											<div class="event-review__time">82`</div>
+											<div class="event-review__deco">
+												<picture>
+													<img alt="ball" src="/assets/img/icon/ball.webp">
+												</picture>
+											</div>
+											<div class="event-review__info">
+												<a href="" class="event-review__player">Sulemana</a>
+												<div class="event-review__event">on for Lookman</div>
+											</div>
+										</div>
+										<div class="review-timeline__divider"></div>
+										<div class="review-timeline__event event-review">
+											<div class="event-review__info">
+												<a href="" class="event-review__player">Sulemana</a>
+												<div class="event-review__event">on for Lookman</div>
+											</div>
+											<div class="event-review__deco">
+												<picture>
+													<img alt="ball" src="/assets/img/icon/change.webp">
+												</picture>
+											</div>
+											<div class="event-review__time">82`</div>
+										</div>
+										<div class="review-timeline__divider"></div>
+										<div class="review-timeline__event event-review">
+											<div class="event-review__info">
+												<a href="" class="event-review__player">Sulemana</a>
+												<div class="event-review__event">on for Lookman</div>
+											</div>
+											<div class="event-review__deco event-review__deco--12">
+												<picture>
+													<img alt="card" src="/assets/img/icon/ycard.webp">
+												</picture>
+											</div>
+											<div class="event-review__time">82`</div>
+										</div>
+										<div class="review-timeline__divider"></div>
+									</div>
+									<div class="review-timeline__time">Full time</div>
+									<div class="review-timeline__divider"></div>
+									<div class="review-timeline__event event-review">
+										<div class="event-review__time"></div>
+										<div class="event-review__deco">
+											<picture>
+												<img alt="whistle" src="/assets/img/icon/icons8-whistle-96.webp">
+											</picture>
+										</div>
+										<div class="event-review__info"></div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__navigation">
+						<div class="footer__logo">
+							<a href="" class="footer__logo-image">
+								<picture>
+									<img alt="logo" src="/assets/img/logo/logo1-removebg-preview.webp">
+								</picture>
+								<!-- <img src="@img/logo_dark.svg" alt="logo" /> -->
+							</a>
+						</div>
+						<div data-fls-spollers="479.98, max" data-fls-spollers-one="" class="footer__nav">
+							<details data-fls-spollers-open="" class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary data-fls-spollers-close="">
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+							<details class="footer__nav-menu">
+								<summary>
+									<h3 class="footer__nav-title">Change language</h3>
+								</summary>
+								<ul class="footer__nav-list">
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Matches</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Table</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Result simulator</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Gaming</a>
+									</li>
+									<li class="footer__nav-item">
+										<a href="#" class="footer__nav-link">Stats</a>
+									</li>
+								</ul>
+							</details>
+						</div>
+					</div>
+					<div class="footer__services">
+						<ul class="footer__services-menu">
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Privacy</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Terms and conditions</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Cookie policy</a>
+							</li>
+							<li class="footer__services-item">
+								<a href="" class="footer__services-link">Cookie Settings</a>
+							</li>
+						</ul>
+					</div>
+					<div class="footer__copyright">
+						<p class="footer__copyright-txt">© 1998-2025 UEFA. All rights reserved.</p>
+						<p class="footer__copyright-txt">
+							The UEFA word, the UEFA logo and all marks related to UEFA competitions,
+        are protected by trademarks and/or copyright of UEFA. No use for
+        commercial purposes may be made of such trademarks. Use of UEFA.com
+        signifies your agreement to the Terms and Conditions and Privacy Policy.
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
